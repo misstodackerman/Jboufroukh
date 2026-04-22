@@ -1,0 +1,8 @@
+mabase_finance.db
+data/
+output/
+*.xlsx
+*.pdf
+__pycache__/
+venv/
+.env
